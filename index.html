@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Activity Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Home Page -->
+  <header>
+    <h1>Student Activity Tracker</h1>
+    <p>Welcome! Track your learning activities below.</p>
+  </header>
+
+  <!-- Activity List -->
+  <section id="activity-list">
+    <h2>My Activities</h2>
+    <ul id="activities"></ul>
+  </section>
+
+  <!-- Progress Summary -->
+  <section id="progress">
+    <h2>Progress Summary</h2>
+    <p id="progress-text">0 out of 0 activities completed</p>
+  </section>
+
+  <!-- Navigation -->
+  <nav>
+    <button onclick="showSection('activity-list')">Activities</button>
+    <button onclick="showSection('progress')">Progress</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
